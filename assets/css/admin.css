@@ -1,0 +1,75 @@
+.wp-s3-sync-bulk-panel {
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+.wp-s3-sync-stats {
+    font-size: 14px;
+    margin-bottom: 16px;
+    color: #1d2327;
+}
+
+.wp-s3-sync-actions {
+    margin-bottom: 16px;
+}
+
+.wp-s3-sync-progress {
+    margin-bottom: 16px;
+}
+
+.wp-s3-sync-progress-bar {
+    width: 100%;
+    height: 24px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.wp-s3-sync-progress-fill {
+    height: 100%;
+    background: #2271b1;
+    transition: width 0.3s ease;
+}
+
+.wp-s3-sync-progress-text {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #646970;
+}
+
+.wp-s3-sync-log {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #c3c4c7;
+    background: #f6f7f7;
+    padding: 8px 12px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.wp-s3-sync-log-line.log-ok {
+    color: #00a32a;
+}
+
+.wp-s3-sync-log-line.log-error {
+    color: #d63638;
+}
+
+.wp-s3-sync-log-line.log-skipped {
+    color: #996800;
+}
+
+.wp-s3-sync-test-result {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+.wp-s3-sync-test-result.success {
+    color: #00a32a;
+}
+
+.wp-s3-sync-test-result.error {
+    color: #d63638;
+}
